@@ -1,0 +1,9 @@
+{
+  "name": "v2Assistente de Beleza O Boticário",
+  "description": "Receba sugestões personalizadas de maquiagem e looks com base na sua aparência, vídeo e conversa. Usa sua câmera para análise em tempo real.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "prompt": ""
+}
